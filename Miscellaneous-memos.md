@@ -2,22 +2,23 @@
 
 ## セルフスイッチ
 
-$gameSelfSwitches.value(key) でアクセス。
-書き換えは $gameSelfSwitches.setValue(key, value)
+`$gameSelfSwitches.value(key)` でアクセス。
+書き換えは `$gameSelfSwitches.setValue(key, value)`
 
-key は [mapId, eventId, スイッチ]
+key は `[mapId, eventId, スイッチ]`
+
 スイッチは文字列で "A" ～ "D" が入る。
 
 例：
-$gameSelfSwitches.setValue([1, 7, 'A'], true);
+`$gameSelfSwitches.setValue([1, 7, 'A'], true);`
 
 ## マップデータ
 
-$dataMapInfos
+`$dataMapInfos`
 
 ### イベント
 
-$dataMap.events
+`$dataMap.events`
 
 ## イベントリスト
 
